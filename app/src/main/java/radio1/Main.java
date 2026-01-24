@@ -1,6 +1,11 @@
 package radio1;
 import java.util.Scanner;
 
+/**
+ * * @author Diego Ayala y David Berganza
+ * @version 1.0
+ */
+
 public class Main {
     public static void main(String[] args) {
         IRadio miRadio = new MiRadio(); 
