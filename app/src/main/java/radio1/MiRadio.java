@@ -1,11 +1,17 @@
 package radio1;
 
+/**
+ * Implementación de la radio.
+ * Maneja lógica y el almacenamiento en arreglos.
+ */
+
 public class MiRadio implements IRadio {
     private boolean encendido = false;
     private boolean esAM = true; 
     private int estacionAM = 530;
     private double estacionFM = 87.9;
     
+/** Arreglos para memorizar 12 estaciones. */
     private int[] botonesAM = new int[12];
     private double[] botonesFM = new double[12];
 
